@@ -1,5 +1,5 @@
 {
-  "name": "application",
+  "name": "@loudness-worklet/app",
   "private": true,
   "type": "module",
   "scripts": {
@@ -11,6 +11,7 @@
     "preview": "vp preview"
   },
   "devDependencies": {
+    "@loudness-worklet/lib": "*",
     "@sveltejs/adapter-static": "^3.0.10",
     "@sveltejs/kit": "^2.70.3",
     "@sveltejs/vite-plugin-svelte": "^7.3.1",
@@ -18,11 +19,10 @@
     "@types/audioworklet": "^0.0.100",
     "daisyui": "^5.7.47",
     "echarts": "^6.1.0",
-    "loudness-worklet": "^2.1.0",
     "svelte": "^5.57.1",
     "svelte-check": "^4.7.6",
     "tailwindcss": "^4.3.3",
     "typescript": "^6.0.0",
-    "vite-plus": "1.3.0"
+    "vite-plus": "1.11.1"
   }
 }

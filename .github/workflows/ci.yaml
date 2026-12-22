@@ -36,8 +36,8 @@ jobs:
 
       - name: Check, Test and Build
         run: |
-          npx vp run application#check
-          npx vp run library#check
+          npx vp run @loudness-worklet/lib#build
+          npx vp run @loudness-worklet/app#check
+          npx vp check
           npx vp test
-          npx vp run library#build
-          npx vp run application#build
+          npx vp run @loudness-worklet/app#build
