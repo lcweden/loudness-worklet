@@ -1,6 +1,6 @@
 {
   "name": "Loudness Worklet Dev Container",
-  "image": "ghcr.io/voidzero-dev/vite-plus:1.3.0",
+  "image": "ghcr.io/voidzero-dev/vite-plus:1.11.1",
   "customizations": {
     "vscode": {
       "settings": {
@@ -20,7 +20,6 @@
       "extensions": [
         "bradlc.vscode-tailwindcss",
         "svelte.svelte-vscode",
-        "vscode-icons-team.vscode-icons",
         "VoidZero.vite-plus-extension-pack"
       ]
     }

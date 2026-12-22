@@ -2,7 +2,6 @@
   "recommendations": [
     "bradlc.vscode-tailwindcss",
     "svelte.svelte-vscode",
-    "vscode-icons-team.vscode-icons",
     "VoidZero.vite-plus-extension-pack"
   ]
 }
